@@ -1,19 +1,6 @@
 name: Build and Publish OpenELIS Demo DB
 on:
-  push:
-    branches:
-      - master
-      - 'release-*'
-    tags:
-      - '[0-9]+.[0-9]+.[0-9]+'
-
-    paths:
-      - '.github/workflows/build_publish_openelis_demoDB.yml'
-      - 'package/docker/demoDB/**'
-      - 'scripts/database/**'
-
-  repository_dispatch:
-    types: ['bahmni-scripts-trigger']
+  workflow_dispatch:
 
 jobs:
   docker-build-publish:

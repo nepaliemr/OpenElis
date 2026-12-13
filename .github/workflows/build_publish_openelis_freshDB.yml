@@ -1,17 +1,6 @@
 name: Build and Publish OpenELIS Fresh DB
 on:
-  push:
-    branches:
-      - master
-      - 'release-*'
-    tags:
-      - '[0-9]+.[0-9]+.[0-9]+'
-
-    paths:
-      - '.github/workflows/build_publish_openelis_freshDB.yml'
-      - 'package/docker/freshDB/**'
-      - 'scripts/database/**'
-      - 'db_backup/*.sql'
+  workflow_dispatch:
 
 jobs:
   docker-build-publish:
